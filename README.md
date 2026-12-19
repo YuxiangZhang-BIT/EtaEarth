@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1 align="center"><img src="assets/etaearth-icon.png" width="240" alt="EtaEarth"></h1>
+<img src="assets/etaearth-icon.png" width="240" alt="EtaEarth">
 
 <h2 align="center">Elastic-Depth Multimodal Earth Observation Foundation Model<br>with Unified Spatiotemporal Latent Prediction</h2>
 
