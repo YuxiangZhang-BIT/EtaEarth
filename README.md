@@ -6,6 +6,8 @@
 
 Yuxiang Zhang, Pengfei Zhang, Wenyuan Li, Han Ma, Yichuan Ma, Mengmeng Zhang, Wei Li, Ran Tao, Shunlin Liang
 
+[[Paper 📰 coming soon]]() [[Project Page ✨]](https://yuxiangzhang-bit.github.io/EtaEarth-website/) [[Datasets 🤗 coming soon]](https://huggingface.co/datasets/YuxiangZhang-BIT/)
+
 [Overview](#overview) · [Architecture](#architecture) · [Pretraining](#pretraining) · [Results](#results) · [Contact](#contact)
 
 </div>
