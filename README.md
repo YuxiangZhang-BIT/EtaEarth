@@ -1,8 +1,8 @@
 <div align="center">
 
-# EtaEarth
+<h1 align="center"><img src="assets/etaearth-icon.png" width="240" alt="EtaEarth"></h1>
 
-**Elastic-Depth Multimodal Earth Observation Foundation Model with Unified Spatiotemporal Latent Prediction**
+<h2 align="center">Elastic-Depth Multimodal Earth Observation Foundation Model<br>with Unified Spatiotemporal Latent Prediction</h2>
 
 Yuxiang Zhang, Pengfei Zhang, Wenyuan Li, Han Ma, Yichuan Ma, Mengmeng Zhang, Wei Li, Ran Tao, Shunlin Liang
 
@@ -39,12 +39,12 @@ Yuxiang Zhang, Pengfei Zhang, Wenyuan Li, Han Ma, Yichuan Ma, Mengmeng Zhang, We
 
 **Elastic-depth layer looping.** Each encoder applies two groups of Transformer layers, repeating each group $K$ times. A loop-conditioned residual modulator adjusts the attention and feed-forward updates at each step. Increasing $K$ adds computation while keeping the backbone parameter count fixed.
 
-| Model | Backbone parameters | Embedding dimension | Layers per encoder at K = 1 | Layers per encoder at K = 3 |
+| Model | Backbone parameters | Embedding dimension | Layers (K = 1) | Layers (K = 3) |
 | --- | ---: | ---: | ---: | ---: |
-| EtaEarth-Base | 46.47M | 768 | 2 | 6 |
-| EtaEarth-Large | 128.36M | 1024 | 4 | 12 |
+| EtaEarth‑Base | 46.47M | 768 | 2 | 6 |
+| EtaEarth‑Large | 128.36M | 1024 | 4 | 12 |
 
-The layer counts measure effective depth. Backbone parameters include the tokenizer and both encoders.
+Layer counts indicate effective depth per encoder. Backbone parameters include the tokenizer and both encoders.
 
 ## Pretraining
 
